@@ -54,11 +54,13 @@ For each course page the scraper then downloads the HTML, searches for the relev
 
 
 **The 5 courses scraped:**
-1. Accounting and Financial Management MSc
-2. Advanced Aerospace Engineering MSc
-3. Applied Psychology MSc
-4. Project Management MSc
-5. Data Science and Computational Intelligence MSc
+
+1.	Accounting and Financial Management MSc
+2.	Adult Nursing (pre-registration) MSc
+3.	Advanced Aerospace Engineering MSc
+4.	Advanced Clinical Practice MSc
+5.	Advanced Mechanical Engineering MSc
+
 
 For each course page the scraper:
 - Downloads the HTML
